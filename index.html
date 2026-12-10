@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Volodymyr Diadechko - SEO Trainee</title>
+    <title>Volodymyr Diadechko - Junior DevOps / Cloud Engineer</title>
     <meta
       name="description"
-      content="Volodymyr Diadechko - SEO trainee with a technical background in networking, Linux and AWS. Technical SEO, on-page and off-page basics. Based in Kielce, Poland."
+      content="Volodymyr Diadechko - junior DevOps / cloud engineer. AWS Certified Cloud Practitioner. Terraform, Docker, GitHub Actions, AWS (ECS Fargate, VPC, S3, CloudFront), Linux and networking. Based in Kielce, Poland."
     />
     <link rel="canonical" href="https://diadechko.com/" />
     <meta name="robots" content="index, follow" />
@@ -25,10 +25,13 @@
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta property="og:type" content="profile" />
-    <meta property="og:title" content="Volodymyr Diadechko - SEO Trainee" />
+    <meta
+      property="og:title"
+      content="Volodymyr Diadechko - Junior DevOps / Cloud Engineer"
+    />
     <meta
       property="og:description"
-      content="SEO trainee with a technical background in networking, Linux and AWS."
+      content="AWS Certified Cloud Practitioner. Terraform, Docker, GitHub Actions, AWS, Linux and networking."
     />
     <meta property="og:url" content="https://diadechko.com/" />
     <meta property="og:locale" content="en_US" />
@@ -38,10 +41,11 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Volodymyr Diadechko",
-        "jobTitle": "SEO Trainee",
+        "jobTitle": "Junior DevOps / Cloud Engineer",
         "image": "https://diadechko.com/photo.jpg",
         "url": "https://diadechko.com/",
         "email": "mailto:vovadyadechko5@gmail.com",
+        "sameAs": ["https://github.com/Cumen0"],
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Kielce",
@@ -53,11 +57,12 @@
         },
         "knowsLanguage": ["uk", "pl", "en", "ru"],
         "knowsAbout": [
-          "Search engine optimization",
-          "Technical SEO",
           "Amazon Web Services",
+          "Terraform",
+          "Docker",
+          "CI/CD",
           "Linux",
-          "DNS"
+          "Computer networking"
         ]
       }
     </script>
@@ -281,7 +286,7 @@
       }
       @page {
         size: A4;
-        margin: 10mm 13mm;
+        margin: 8mm 12mm;
       }
       @media print {
         :root {
@@ -294,8 +299,8 @@
           --chip: #f1f5f9;
         }
         body {
-          font-size: 9.3pt;
-          line-height: 1.35;
+          font-size: 8.8pt;
+          line-height: 1.28;
         }
         main,
         header,
@@ -324,8 +329,8 @@
           box-shadow: none;
         }
         .contacts {
-          gap: 2px 14px;
-          font-size: 9.4pt;
+          gap: 2px 12px;
+          font-size: 8.8pt;
         }
         h2 {
           margin: 0 0 6px;
@@ -338,11 +343,14 @@
           margin: 0 0 4px;
         }
         section {
-          padding: 5px 0;
+          padding: 4px 0;
           break-inside: avoid;
         }
         ul {
-          margin-top: 3px;
+          margin-top: 2px;
+        }
+        li {
+          margin: 1px 0;
         }
         dl {
           gap: 3px 14px;
@@ -356,7 +364,11 @@
           font-size: 8.8pt;
         }
         .certs {
-          gap: 5px;
+          gap: 4px 14px;
+          grid-template-columns: 1fr 1fr;
+        }
+        .certs .meta {
+          font-size: 8.6pt;
         }
         .badge {
           width: 26px;
@@ -397,16 +409,12 @@
       <div class="head">
         <div>
           <h1>Volodymyr Diadechko</h1>
-          <p class="role">SEO Trainee</p>
+          <p class="role">Junior DevOps / Cloud Engineer</p>
           <ul class="contacts">
             <li>Kielce, Poland</li>
-            <li>
-              <a href="mailto:vovadyadechko5@gmail.com"
-                >vovadyadechko5@gmail.com</a
-              >
-            </li>
+            <li><a href="mailto:vovadyadechko5@gmail.com">vovadyadechko5@gmail.com</a></li>
             <li><a href="tel:+48732969567">+48 732 969 567</a></li>
-            <li>Open to remote, full-time</li>
+            <li><a href="https://github.com/Cumen0">github.com/Cumen0</a></li>
             <li class="print-only">
               <a href="https://diadechko.com/">diadechko.com</a>
             </li>
@@ -430,97 +438,41 @@
       <section aria-labelledby="summary">
         <h2 id="summary">Summary</h2>
         <p>
-          Aspiring SEO specialist with a technical background in networking,
-          Linux and cloud infrastructure. Learning on-page, technical and
-          off-page SEO, with a focus on site structure, indexing and backlink
-          analysis. Looking for a trainee role in a product team to grow into a
-          technical SEO.
+          Junior DevOps / cloud engineer with a networking background
+          (BSc Teleinformatics, Cisco CCNA courses) and an MSc in
+          Cybersecurity in progress. AWS Certified Cloud Practitioner, now
+          preparing for AWS Solutions Architect - Associate. I build AWS
+          infrastructure with Terraform, package apps with Docker and ship them
+          with GitHub Actions - see the projects below and on GitHub.
+          Open to remote or hybrid full-time roles.
         </p>
       </section>
 
-      <section aria-labelledby="seo-skills">
-        <h2 id="seo-skills">SEO skills</h2>
+      <section aria-labelledby="skills">
+        <h2 id="skills">Skills</h2>
         <dl>
-          <dt>Technical SEO</dt>
+          <dt>Cloud (AWS)</dt>
           <dd>
-            Crawling and indexing, robots.txt, sitemap.xml, canonical tags,
-            redirects (301/302), HTTPS, site speed basics
+            VPC, EC2, Auto Scaling, ALB, ECS Fargate, ECR, S3, CloudFront,
+            Route 53, ACM, IAM, IAM Identity Center, DynamoDB
           </dd>
-          <dt>On-page</dt>
+          <dt>IaC</dt>
+          <dd>Terraform (modules, environments, S3 remote state)</dd>
+          <dt>Containers</dt>
+          <dd>Docker, Dockerfile best practices (non-root, slim images)</dd>
+          <dt>CI/CD</dt>
+          <dd>GitHub Actions, Git</dd>
+          <dt>OS &amp; scripting</dt>
+          <dd>Linux, Bash, Python (basic), Ansible (basic)</dd>
+          <dt>Networking</dt>
           <dd>
-            Title, meta description and H1 optimization, search intent, internal
-            linking, site structure
+            TCP/IP, routing and switching, VLANs, DNS, HTTP/TLS, VPN basics
           </dd>
-          <dt>Off-page</dt>
+          <dt>Languages</dt>
           <dd>
-            Backlink analysis, donor evaluation (DR, relevance, traffic, spam),
-            anchor types, rel attributes (nofollow, sponsored, ugc)
-          </dd>
-          <dt>Tools</dt>
-          <dd>
-            Google Search Console, PageSpeed Insights, Screaming Frog SEO
-            Spider, Semrush (basic), Ahrefs (basic), Google Keyword Planner
+            Ukrainian - native, Polish - B2, English - B1, Russian - fluent
           </dd>
         </dl>
-      </section>
-
-      <section aria-labelledby="tech-skills">
-        <h2 id="tech-skills">Technical skills</h2>
-        <ul class="chips">
-          <li>Linux</li>
-          <li>DNS</li>
-          <li>HTTP/HTTPS</li>
-          <li>HTML/CSS basics</li>
-          <li>Git</li>
-          <li>AWS (S3, CloudFront, Route 53)</li>
-          <li>Terraform</li>
-          <li>Docker</li>
-          <li>Bash</li>
-          <li>Python basics</li>
-        </ul>
-      </section>
-
-      <section aria-labelledby="projects">
-        <h2 id="projects">Projects</h2>
-        <h3>This website - diadechko.com</h3>
-        <ul>
-          <li>
-            Static site on AWS: private S3 bucket behind CloudFront (Origin
-            Access Control), HTTPS with an ACM certificate, HTTP to HTTPS 301
-            redirect
-          </li>
-          <li>DNS in Route 53 with CAA, SPF and DMARC records</li>
-          <li>
-            robots.txt, sitemap.xml, canonical tag, Open Graph and schema.org
-            Person structured data
-          </li>
-          <li>
-            Fixed S3 returning 403 instead of 404 for missing pages with a
-            CloudFront custom error response
-          </li>
-          <li>
-            Verified the domain in Google Search Console via DNS TXT and
-            submitted the sitemap; crawled with Screaming Frog
-          </li>
-          <li>
-            PageSpeed Insights (Lighthouse): 100 for Performance, Accessibility,
-            Best Practices and SEO on mobile and desktop
-          </li>
-        </ul>
-      </section>
-
-      <section aria-labelledby="experience">
-        <h2 id="experience">Experience</h2>
-        <h3>IT Intern (university internship) - VIKA</h3>
-        <p class="meta">Kielce, Poland | Late 2024 - early 2025</p>
-      </section>
-
-      <section aria-labelledby="education">
-        <h2 id="education">Education</h2>
-        <h3>MSc Cybersecurity - Kielce University of Technology</h3>
-        <p class="meta">2026 - 2027 (in progress)</p>
-        <h3>BSc Teleinformatics - Kielce University of Technology</h3>
-        <p class="meta">2022 - 2026</p>
       </section>
 
       <section aria-labelledby="certificates">
@@ -529,45 +481,182 @@
           <li>
             <img
               class="badge"
-              src="/ahrefs-badge.png"
+              src="/aws-ccp-badge.png"
               width="38"
               height="38"
-              alt="Ahrefs Certification badge"
+              alt="AWS Certified Cloud Practitioner badge"
               loading="lazy"
             />
             <div>
               <a
-                href="https://ahrefs.com/academy/certificate/98de2a9774b943caae6ef9b2c6424752"
-                ><strong>Ahrefs Certification</strong> - Ahrefs Academy</a
+                href="https://www.credly.com/badges/5aa80cec-5c40-4fcc-84a8-924562036de5/public_url"
+                ><strong>AWS Certified Cloud Practitioner</strong> - Amazon Web
+                Services</a
               >
-              <p class="meta">Certified in Ahrefs' Marketing Platform</p>
+            </div>
+          </li>
+          <li>
+            <span class="badge badge-pending" aria-hidden="true"></span>
+            <div>
+              <strong>AWS Certified Solutions Architect - Associate</strong>
+              <p class="meta">In progress</p>
             </div>
           </li>
           <li>
             <img
               class="badge"
-              src="/hubspot-aeo-badge.png"
-              width="40"
+              src="/aws-cloud-quest-badge.png"
+              width="38"
               height="38"
-              alt="HubSpot Academy AEO Fundamentals badge"
+              alt="AWS Cloud Quest: Cloud Practitioner badge"
               loading="lazy"
             />
             <div>
-              <a href="/hubspot-aeo-certificate.jpg"
-                ><strong>AEO Fundamentals (Answer Engine Optimization)</strong>
-                - HubSpot Academy</a
+              <a
+                href="https://www.credly.com/badges/b02bfe5d-f391-4957-b93a-ae60df06695e/public_url"
+                ><strong>AWS Cloud Quest: Cloud Practitioner</strong> - training
+                badge</a
+              >
+            </div>
+          </li>
+          <li>
+            <img
+              class="badge"
+              src="/cisco-ensa-badge.png"
+              width="38"
+              height="38"
+              alt="Cisco Networking Academy CCNA: Enterprise Networking, Security, and Automation badge"
+              loading="lazy"
+            />
+            <div>
+              <a
+                href="https://www.credly.com/badges/8eb06d08-28fc-41a7-896b-c105dfcf8a0f/public_url"
+                ><strong
+                  >CCNA: Enterprise Networking, Security, and Automation</strong
+                >
+                - Cisco Networking Academy</a
+              >
+            </div>
+          </li>
+          <li>
+            <img
+              class="badge"
+              src="/cisco-srwe-badge.png"
+              width="38"
+              height="38"
+              alt="Cisco Networking Academy CCNA: Switching, Routing, and Wireless Essentials badge"
+              loading="lazy"
+            />
+            <div>
+              <a
+                href="https://www.credly.com/badges/5ec3f905-4e19-4438-acbe-1cb6d6f5a1b0/public_url"
+                ><strong
+                  >CCNA: Switching, Routing, and Wireless Essentials</strong
+                >
+                - Cisco Networking Academy</a
               >
             </div>
           </li>
         </ul>
       </section>
 
-      <section aria-labelledby="languages">
-        <h2 id="languages">Languages</h2>
+      <section aria-labelledby="projects">
+        <h2 id="projects">Projects</h2>
+
+        <h3>
+          <a href="https://github.com/Cumen0/terraform-aws-fargate"
+            >To-do app on AWS ECS Fargate</a
+          >
+          - Terraform, Docker, GitHub Actions
+        </h3>
+        <ul>
+          <li>
+            Flask app with DynamoDB, containerized with Docker and running on
+            ECS Fargate in private subnets behind an HTTPS Application Load
+            Balancer (ACM certificate, custom domain)
+          </li>
+          <li>
+            Infrastructure fully in Terraform: reusable modules (network, ALB,
+            ECS, ECR, DynamoDB), separate environment config, S3 remote state
+          </li>
+          <li>
+            CI/CD with GitHub Actions on every push: Terraform plan and apply,
+            Docker build, push to ECR tagged with the commit SHA, ECS rolling
+            deployment
+          </li>
+          <li>
+            Security: IAM task role with least-privilege DynamoDB access, no
+            credentials in code, security groups limited to required ports,
+            non-root container
+          </li>
+        </ul>
+
+        <h3>
+          <a href="https://github.com/Cumen0/terraform-iac-usage"
+            >Terraform on AWS - practice projects</a
+          >
+        </h3>
+        <ul>
+          <li>
+            Web servers in an Auto Scaling group behind an ALB, launch template
+            with a Bash bootstrap script, HTTPS via ACM with DNS validation in
+            Route 53
+          </li>
+          <li>
+            IAM Identity Center (SSO) users and permission sets managed as code,
+            plus a static website module (S3, CloudFront, ACM)
+          </li>
+        </ul>
+
+        <h3>This website - diadechko.com</h3>
+        <ul>
+          <li>
+            Private S3 bucket behind CloudFront with Origin Access Control,
+            HTTPS with ACM, HTTP to HTTPS redirect, Lighthouse 100 on mobile
+            and desktop
+          </li>
+          <li>
+            Route 53 DNS with CAA, SPF and DMARC records; Bash deploy script
+            (S3 sync with cache headers and CloudFront invalidation)
+          </li>
+          <li>
+            Debugged S3 returning 403 instead of 404 for missing pages and fixed
+            it with a CloudFront custom error response
+          </li>
+        </ul>
+
+        <h3>Cloud security course project (team, in progress)</h3>
+        <ul>
+          <li>
+            Kubernetes cluster on AWS EKS provisioned with Terraform, extended
+            with AWS Client VPN (OpenVPN) for private access
+          </li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="experience">
+        <h2 id="experience">Experience</h2>
+        <h3>IT Intern (university internship) - VIKA</h3>
+        <p class="meta">Kielce, Poland | Late 2024 - early 2025</p>
         <p>
-          Ukrainian - native | Polish - B2 | English - B1 | Russian - fluent
+          IT support for office staff, client records in Bitrix24 CRM, helped
+          plan the structure of the company website.
         </p>
       </section>
+
+      <section aria-labelledby="education">
+        <h2 id="education">Education</h2>
+        <p>
+          <strong>MSc Cybersecurity</strong> - Kielce University of Technology
+          <span class="meta">| 2026 - 2027 (in progress)</span>
+        </p>
+        <p>
+          <strong>BSc Teleinformatics</strong> - Kielce University of
+          Technology <span class="meta">| 2022 - 2026</span>
+        </p>
+      </section>
+
+
     </main>
   </body>
 </html>

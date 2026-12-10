@@ -1,8 +1,8 @@
 # diadechko.com - resume site
 
-Personal resume site of Volodymyr Diadechko (SEO Trainee): https://diadechko.com
+Personal resume site of Volodymyr Diadechko (Junior DevOps / Cloud Engineer): https://diadechko.com
 
-A single static HTML page with a PDF version of the CV, hosted on AWS and set up with technical SEO best practices.
+A single static HTML page with a PDF version of the CV, hosted on AWS (S3 + CloudFront + Route 53).
 
 ## Architecture
 
@@ -20,7 +20,7 @@ DNS: Route 53 hosted zone (ALIAS A/AAAA -> CloudFront, CAA, SPF, DMARC)
 - **Route 53** - CAA (`amazon.com` only), SPF `-all` and DMARC `p=reject` because the domain sends no mail
 - All resources tagged: `Project=resume-site`, `Environment=prod`, `Owner=vova`, `ManagedBy=console`
 
-## SEO
+## Web basics
 
 - `<title>`, meta description, canonical, Open Graph, `lang`
 - schema.org `Person` (JSON-LD)
