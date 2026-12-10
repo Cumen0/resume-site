@@ -281,12 +281,13 @@
         padding-top: 8px;
         padding-bottom: 48px;
       }
-      .print-only {
+      .print-only,
+      .rodo {
         display: none;
       }
       @page {
         size: A4;
-        margin: 8mm 12mm;
+        margin: 7mm 12mm 6mm;
       }
       @media print {
         :root {
@@ -321,6 +322,15 @@
         }
         .print-only {
           display: list-item;
+        }
+        .rodo {
+          display: block;
+          margin-top: 6px;
+          padding-top: 4px;
+          border-top: 1px solid var(--line);
+          font-size: 6.8pt;
+          line-height: 1.25;
+          color: var(--muted);
         }
         .photo {
           width: 84px;
@@ -442,8 +452,8 @@
           Cybersecurity in progress. AWS Certified Cloud Practitioner, now
           preparing for AWS Solutions Architect - Associate. I build AWS
           infrastructure with Terraform, package apps with Docker and ship them
-          with GitHub Actions - see the projects below and on GitHub.
-          Open to remote or hybrid full-time roles.
+          with GitHub Actions. Open to remote or
+          hybrid full-time roles.
         </p>
       </section>
 
@@ -615,12 +625,9 @@
             and desktop
           </li>
           <li>
-            Route 53 DNS with CAA, SPF and DMARC records; Bash deploy script
-            (S3 sync with cache headers and CloudFront invalidation)
-          </li>
-          <li>
-            Debugged S3 returning 403 instead of 404 for missing pages and fixed
-            it with a CloudFront custom error response
+            Route 53 DNS (CAA, SPF, DMARC), Bash deploy script with CloudFront
+            invalidation; fixed S3 returning 403 instead of 404 with a
+            CloudFront custom error response
           </li>
         </ul>
 
@@ -656,6 +663,12 @@
       </section>
 
 
+      <p class="rodo">
+        I hereby consent to the processing of my personal data included in
+        this CV for the purposes of the recruitment process, in accordance with
+        Regulation (EU) 2016/679 of the European Parliament and of the Council
+        of 27 April 2016 (GDPR / RODO).
+      </p>
     </main>
   </body>
 </html>
